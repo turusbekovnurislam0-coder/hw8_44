@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="clock" aria-label="Стрелочные часы">
+      
+      <template id="tickTemplate">
+        <div class="tick"></div>
+      </template>
+      
+      <template id="markTemplate">
+        <div class="mark"></div>
+      </template>
+      
+      <div id="ticks"></div>
+      <div id="marks"></div>
+      
+      <div class="hand hour" id="handHour"></div>
+      <div class="hand minute" id="handMinute"></div>
+      <div class="hand second" id="handSecond"></div>
+      
+      <div class="pin" aria-hidden="true"></div>
+
+
+
+    </div>
+    <div class="digital" id="digital">--:--:--</div>
+    
+    <div id="time"></div>
+      <div class="controls">
+      <button id="startBtn">Старт</button>
+      <button id="stopBtn">Стоп</button>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+  </html>
+  

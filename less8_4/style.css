@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background-color: #0f1115;
+  color: #e6e7ea;
+}
+.clock {
+  width: 320px;
+  height: 320px;
+  position: relative;
+  border-radius: 50%;
+  /* background-color: ; */
+  box-shadow: inset 0 0 30px #0a0f1b, 0 15px 40px rgb(0, 0, 0, 0.35);
+}
+.mark {
+  position: absolute;
+  width: 4px;
+  height: 18px;
+  background-color: #2f3758;
+  transform-origin: 50% 140px;
+  border-radius: 2px;
+}
+.tick {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 2px;
+  height: 8px;
+  transform-origin: 50% 144px;
+  border-radius: 2px;
+  opacity: 0.9;
+}
+.hand {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: 50% 100%;
+  transform: translate(-50%, -50%) rotate(0deg);
+  border-radius: 8px;
+}
+.hand.hour {
+  width: 8px;
+  height: 90px;
+  background: #e6e7ea;
+}
+.hand.minute {
+  width: 6px;
+  height: 120px;
+  background: #d5d8e6;
+}
+.hand.second {
+  width: 2px;
+  height: 135px;
+  background: #ff6b6b;
+}
+.pin {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  background: #1e2438;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 2px #0f1320;
+  border-radius: 50%;
+  border: 2px solid #2e3550;
+}
+.digital {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 18px;
+  color: #9aa0aa;
+  letter-spacing: 0.5px;
+}
+#marks {
+  position: absolute;
+  top: 12%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+#ticks {
+  position: absolute;
+  top: 8%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #111;
+  color: #00ffea;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 60px;
+}
+
+#time {
+  font-size: 60px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  padding: 15px 30px;
+  border: 2px solid #00ffea;
+  border-radius: 12px;
+  text-shadow: 0 0 12px #00ffea;
+  box-shadow: 0 0 18px rgba(0, 255, 234, 0.4);
+  margin-bottom: 25px;
+}
+
+/* Контейнер кнопок */
+.controls {
+  display: flex;
+  gap: 15px;
+}
+
+button {
+  padding: 10px 26px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: 0.25s;
+  font-weight: 600;
+}
+
+/* Старт — зелёная */
+#startBtn {
+  background: #00c853;
+  color: white;
+}
+#startBtn:hover {
+  background: #00e676;
+  box-shadow: 0 0 12px rgba(0, 230, 118, 0.7);
+}
+
+/* Стоп — красная */
+#stopBtn {
+  background: #d50000;
+  color: white;
+}
+#stopBtn:hover {
+  background: #ff1744;
+  box-shadow: 0 0 12px rgba(255, 23, 68, 0.7);
+}
